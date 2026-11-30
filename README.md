@@ -105,6 +105,22 @@ n8n의 각 노드 출력값을 확인하며 품목과 규격 및 수량이 다�
 
 * 전체 슬라이드 및 화면 증빙은 저장소에 함께 업로드된 [발표자료 PDF](./KT_%EB%B0%9C%EC%A3%BC%20%EB%B0%8F%20%EC%9E%AC%EA%B3%A0%EA%B4%80%EB%A6%AC%20%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8.pdf)에서 확인할 수 있습니다.
 
+![프로젝트 표지](./assets/slides/slide-0001.jpg)
+
+![가정 기반 기대효과](./assets/slides/slide-0006.jpg)
+
+![현장 검증 계획](./assets/slides/slide-0007.jpg)
+
+![사진 인식 및 자동 등록 워크플로](./assets/slides/slide-0011.jpg)
+
+![관리자 응답 및 발주 확정 워크플로](./assets/slides/slide-0013.jpg)
+
+![Slack 사진 기반 재고 등록](./assets/slides/slide-0015.jpg)
+
+![Slack 발주 승인](./assets/slides/slide-0018.jpg)
+
+![As-Is / To-Be 업무 비교](./assets/slides/slide-0020.jpg)
+
 ## 기술 구성
 
 - **Workflow**: n8n
