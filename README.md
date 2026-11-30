@@ -103,7 +103,7 @@ n8n의 각 노드 출력값을 확인하며 품목과 규격 및 수량이 다�
 
 ## 발표자료
 
-* 전체 슬라이드 및 화면 증빙은 저장소에 함께 업로드된 [발표자료 PDF](./KT_%EB%B0%9C%EC%A3%BC%20%EB%B0%8F%20%EC%9E%AC%EA%B3%A0%EA%B4%80%EB%A6%AC%20%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8.pdf)에서 확인할 수 있습니다.
+* 프로젝트 최종 발표자료는 [발표자료 PDF](./KT_%EB%B0%9C%EC%A3%BC%20%EB%B0%8F%20%EC%9E%AC%EA%B3%A0%EA%B4%80%EB%A6%AC%20%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8.pdf)에서 확인할 수 있습니다.
 
 ![프로젝트 표지](./assets/slides/slide-0001.jpg)
 
